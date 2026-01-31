@@ -87,7 +87,8 @@ int main(){
 
         printf("Enter Plain Text: ");
         fgets(plainText, sizeof plainText, stdin);
-        plainText[strcspn(plainText, "\n")] = '\0';  // remove newline
+        // remove newline and null terminate
+        plainText[strcspn(plainText, "\n")] = '\0'; 
 
         printf("\nEnter Shift Key: ");
         fgets(buf, sizeof buf, stdin);
@@ -103,7 +104,8 @@ int main(){
 
         printf("Enter Cipher Text: ");
         fgets(cipherText, sizeof cipherText, stdin);
-        cipherText[strcspn(cipherText, "\n")] = '\0';  // remove newline and null terminate
+        // remove newline and null terminate
+        cipherText[strcspn(cipherText, "\n")] = '\0';  
 
         printf("\nEnter Shift Key: ");
         fgets(buf, sizeof buf, stdin);
